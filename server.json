@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nanoip-org/nanoip-mcp",
+  "title": "NanoIP Platform MCP",
+  "description": "Official OAuth 2.1 remote MCP for NanoIP: manage proxies, ASN routes, quotes & guarded renewals.",
+  "websiteUrl": "https://www.nanoip.net/tools/mcp",
+  "icons": [
+    {
+      "src": "https://www.nanoip.net/logo-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/nanoip-org/nanoip-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.nanoip.net/mcp"
+    }
+  ]
+}
