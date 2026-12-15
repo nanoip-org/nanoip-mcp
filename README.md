@@ -3,6 +3,8 @@
 [![Official MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-6366f1)](https://www.nanoip.net/tools/mcp)
 [![OAuth 2.1](https://img.shields.io/badge/Auth-OAuth%202.1%20PKCE%20%2B%20PAT-10b981)](https://mcp.nanoip.net/.well-known/oauth-protected-resource)
 [![Tools](https://img.shields.io/badge/Tools-14%20Production%20Tools-0ea5e9)](https://www.nanoip.net/tools/mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nanoip-org-nanoip-mcp-380dbe26/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nanoip-org-nanoip-mcp-380dbe26)
+
 
 Official hosted **Remote Streamable HTTP MCP server** for [NanoIP](https://www.nanoip.net) — connect **ChatGPT, Claude, Claude Code, OpenAI Codex, Cursor, Antigravity, and VS Code** to inspect balances and proxy fleets, estimate prices with coupons, extract dynamic residential/mobile routes by carrier ASN (such as US AT&T `AS7018`), export static ISP proxies, and execute guarded two-step purchases or renewals under a shared 24-hour AI wallet cap.
 
